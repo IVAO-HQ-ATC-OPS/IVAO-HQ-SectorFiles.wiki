@@ -1,6 +1,6 @@
 ![Ivao_blue](https://github.com/user-attachments/assets/03d41c96-122a-4277-be61-2687211559a8)
 
-# Welcome to the IVAO-HQ-SectorFiles wiki !
+Welcome to the IVAO-HQ-SectorFiles wiki !
 
      This Github project will helps in the devlopment of the **IVAO HQ Sectorfiles**. Find IVAO network here : https://ivao.aero/ and HQ FIR here : https://wiki.ivao.aero/en/home/atcoperations/hqas_inactdiv.
 
